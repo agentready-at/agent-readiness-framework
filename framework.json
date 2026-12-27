@@ -1,0 +1,53 @@
+{
+  "name": "Agent Readiness Framework",
+  "version": "1.0",
+  "publisher": "AgentReady Österreich",
+  "url": "https://agentready.at/agent-readiness/",
+  "dimensions": [
+    {
+      "id": "discoverability",
+      "name": "Discoverability",
+      "url": "https://agentready.at/agent-readiness/discoverability/",
+      "question": {
+        "de": "Findet der Agent das passende Angebot für die konkrete Anfrage?",
+        "en": "Can the agent find an offer that fits the request?"
+      }
+    },
+    {
+      "id": "understandability",
+      "name": "Understandability",
+      "url": "https://agentready.at/agent-readiness/#understandability",
+      "question": {
+        "de": "Kann er Preise, Leistungen, Fristen und Ausnahmen eindeutig zuordnen?",
+        "en": "Can it tell which prices, services, deadlines and exceptions apply?"
+      }
+    },
+    {
+      "id": "interactability",
+      "name": "Interactability",
+      "url": "https://agentready.at/agent-readiness/#interactability",
+      "question": {
+        "de": "Welche Schritte kann er ausführen und wann wird eine Aktion verbindlich?",
+        "en": "Which steps can it carry out and when does an action become binding?"
+      }
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "url": "https://agentready.at/agent-readiness/#security",
+      "question": {
+        "de": "Wer darf welche Aktion freigeben und wie setzt der Dienst diese Grenzen durch?",
+        "en": "Who can authorize each action and how does the service enforce those limits?"
+      }
+    },
+    {
+      "id": "measurability",
+      "name": "Measurability",
+      "url": "https://agentready.at/agent-readiness/#measurability",
+      "question": {
+        "de": "Wie unterscheidet der Betrieb eine Anfrage, einen Abbruch und einen bestätigten Abschluss?",
+        "en": "Can the business distinguish an inquiry, an abandoned attempt and a confirmed transaction?"
+      }
+    }
+  ]
+}
