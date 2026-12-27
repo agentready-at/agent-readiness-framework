@@ -2,7 +2,7 @@
 
 **Deutsch** · [English](#contribute-in-english)
 
-[Offene Beiträge ansehen](https://github.com/agentready-at/agent-readiness-framework/issues) · [Beitrag einreichen](https://github.com/agentready-at/agent-readiness-framework/issues/new) · [Kontakt ohne GitHub-Konto](https://agentready.at/kontakt/)
+[Offene Beiträge ansehen](https://github.com/agentready-at/agent-readiness-framework/issues) · [Beitrag einreichen](https://github.com/agentready-at/agent-readiness-framework/issues/new?template=feedback.md) · [Kontakt ohne GitHub-Konto](https://agentready.at/kontakt/)
 
 Eine kurze Nachricht genügt. Welcher Teil des Modells oder welche Aussage auf agentready.at sollte sich ändern? Je nach Anliegen helfen uns folgende Angaben.
 
@@ -19,7 +19,7 @@ Die Redaktion von AgentReady Österreich prüft die Belege und entscheidet über
 
 ## Contribute in English
 
-[Browse issues](https://github.com/agentready-at/agent-readiness-framework/issues) · [Open an issue](https://github.com/agentready-at/agent-readiness-framework/issues/new) · [Contact us without GitHub](https://agentready.at/kontakt/)
+[Browse issues](https://github.com/agentready-at/agent-readiness-framework/issues) · [Open an issue](https://github.com/agentready-at/agent-readiness-framework/issues/new?template=feedback.md) · [Contact us without GitHub](https://agentready.at/kontakt/)
 
 Tell us which dimension or passage you would change and why it matters for B2A. We welcome proposals, research, technical specifications and corrections. Please link to the original source and identify the relevant section, version or limitation. For field observations, include the system, date, task and outcome.
 

@@ -32,6 +32,6 @@ Die Fachseiten auf agentready.at unterscheiden drei Fragen, die bei der Bewertun
 
 AgentReady Österreich betreut dieses herstellerunabhängige Wissensmodell redaktionell. Wir ordnen technische Standards, empirische Befunde und experimentelle Ansätze nach ihrer Bedeutung für B2A ein. Das Framework legt keine eigenen Konformitätsanforderungen fest. Die ausführlichen Definitionen und Quellen pflegen wir auf [agentready.at](https://agentready.at/agent-readiness/).
 
-**Welche Erkenntnis fehlt?** Wir freuen uns über [Vorschläge, Studien, technische Spezifikationen und Korrekturen](https://github.com/agentready-at/agent-readiness-framework/issues/new). Beiträge sind auf Deutsch und Englisch willkommen. Sie erreichen uns auch [ohne GitHub-Konto](https://agentready.at/kontakt/).
+**Welche Erkenntnis fehlt?** Wir freuen uns über [Vorschläge, Studien, technische Spezifikationen und Korrekturen](https://github.com/agentready-at/agent-readiness-framework/issues/new?template=feedback.md). Beiträge sind auf Deutsch und Englisch willkommen. Sie erreichen uns auch [ohne GitHub-Konto](https://agentready.at/kontakt/).
 
 [Modell als JSON](framework.json) · [Redaktion und Impressum](https://agentready.at/impressum/)

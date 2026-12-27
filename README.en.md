@@ -32,6 +32,6 @@ Our German reference pages distinguish three questions.
 
 AgentReady Austria maintains this vendor-neutral reference model. We examine technical standards, empirical findings and experimental approaches through the lens of B2A. The framework sets no conformance requirements of its own. We maintain detailed definitions and sources on [agentready.at](https://agentready.at/agent-readiness/).
 
-**What are we missing?** [Suggest a change, share research or a specification, or report a correction](https://github.com/agentready-at/agent-readiness-framework/issues/new) in German or English. You can also [contact us without a GitHub account](https://agentready.at/kontakt/).
+**What are we missing?** [Suggest a change, share research or a specification, or report a correction](https://github.com/agentready-at/agent-readiness-framework/issues/new?template=feedback.md) in German or English. You can also [contact us without a GitHub account](https://agentready.at/kontakt/).
 
 [Model in JSON](framework.json) · [Publisher and legal information](https://agentready.at/impressum/)
