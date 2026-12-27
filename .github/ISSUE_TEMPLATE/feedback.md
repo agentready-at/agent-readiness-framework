@@ -1,3 +1,8 @@
+---
+name: Vorschlag oder Korrektur / Feedback
+about: Studien, technische Spezifikationen und Änderungen am Framework vorschlagen. Share research or suggest a change.
+---
+
 <!-- Deutsch oder Englisch genügt. German or English is welcome.
 Öffentlich. Keine vertraulichen Daten oder Sicherheitslücken posten.
 Public issue. Omit confidential data and vulnerability details. -->
